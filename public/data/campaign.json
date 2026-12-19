@@ -1,0 +1,111 @@
+[
+  {
+    "id": "tutorial",
+    "nextset": "",
+    "levels": [
+      {
+        "id": "tutorial_1",
+        "minquota": 100,
+        "time": 0
+      },
+      {
+        "id": "tutorial_2",
+        "minquota": 97,
+        "time": 0
+      },
+      {
+        "id": "tutorial_3",
+        "minquota": 100,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "id": "set01",
+    "nextset": "set02",
+    "levels": [
+      {
+        "id": "level_peep",
+        "minquota": 50,
+        "time": 3600
+      },
+      {
+        "id": "level_sofa",
+        "minquota": 55,
+        "time": 3600
+      },
+      {
+        "id": "level_mail",
+        "minquota": 60,
+        "time": 3600
+      },
+      {
+        "id": "level_pie",
+        "minquota": 65,
+        "time": 4320
+      },
+      {
+        "id": "level_piano",
+        "minquota": 70,
+        "time": 4320
+      },
+      {
+        "id": "level_bath",
+        "minquota": 75,
+        "time": 4320
+      }
+    ]
+  },
+  {
+    "id": "set02",
+    "nextset": "set03",
+    "levels": [
+      {
+        "id": "level_art",
+        "minquota": 60,
+        "time": 5040
+      },
+      {
+        "id": "level_suntan",
+        "minquota": 65,
+        "time": 5040
+      },
+      {
+        "id": "level_pig",
+        "minquota": 70,
+        "time": 5040
+      },
+      {
+        "id": "level_barbecue",
+        "minquota": 75,
+        "time": 5040
+      }
+    ]
+  },
+  {
+    "id": "set03",
+    "nextset": "",
+    "levels": [
+      {
+        "id": "level_laundry",
+        "minquota": 60,
+        "time": 7200
+      },
+      {
+        "id": "level_fitness",
+        "minquota": 65,
+        "time": 7200
+      },
+      {
+        "id": "level_DIY",
+        "minquota": 70,
+        "time": 7200
+      },
+      {
+        "id": "level_hunter",
+        "minquota": 75,
+        "time": 7200
+      }
+    ]
+  }
+]
